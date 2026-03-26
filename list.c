@@ -102,7 +102,7 @@ void * popCurrent(List * list) {
     else{
         if(list->current->next == NULL){
             Node* izq = list->current->prev;
-            izq = NULL;
+            izq->next = NULL;
         }
         if(list->current == list->head){
             Node* der = list->current->next;
