@@ -92,13 +92,6 @@ void * popBack(List * list) {
 
 void * popCurrent(List * list) {
     if(list->current == NULL || list->head == NULL) return NULL;
-    
-    if(list->current->next != NULL){
-        Node* izq = list->current->prev;
-        Node* der = list->current->next;
-        izq->next = der;
-        der->prev = izq;
-    }
     else{
         if(list->current->next == NULL){
             Node* izq = list->current->prev;
@@ -107,6 +100,13 @@ void * popCurrent(List * list) {
         if(list->current == list->head){
             Node* der = list->current->next;
             list->head = der;
+            
+        if(list->current->next != NULL){
+            Node* izq = list->current->prev;
+            Node* der = list->current->next;
+            izq->next = der;
+            der->prev = izq;
+            }
         }
     }
     void* dato = (void*)list->current->data;  
