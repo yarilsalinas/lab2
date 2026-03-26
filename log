@@ -107,3 +107,13 @@ list.c:105:5: error: unknown type name ‘none’
   105 |     none* dato = (void*)list->current->data;
       |     ^~~~
 30969fa
+Thu Mar 26 07:36:51 PM UTC 2026: 
+ list.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:105:5: error: unknown type name ‘none’
+  105 |     none* dato = (void*)list->current->data;
+      |     ^~~~
+c631455
