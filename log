@@ -122,3 +122,14 @@ Thu Mar 26 07:37:20 PM UTC 2026:
  1 file changed, 1 insertion(+), 1 deletion(-)
  tests:  0|0
 9ff256a
+Thu Mar 26 07:45:58 PM UTC 2026: 
+ list.c | 11 +++++++++--
+ 1 file changed, 9 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:104:19: error: variable ‘izq’ set but not used [-Werror=unused-but-set-variable]
+  104 |             Node* izq = list->current->prev;
+      |                   ^~~
+cc1: all warnings being treated as errors
+a9f9886
