@@ -102,7 +102,7 @@ void * popCurrent(List * list) {
     else{
         if(list->current->prev == NULL) return;
     }
-    dato = list->current->data;  
+    none* dato = (void*)list->current->data;  
     free(list->current);
     return dato;
 }

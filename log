@@ -85,3 +85,25 @@ list.c:105:5: error: ‘dato’ undeclared (first use in this function)
       |     ^~~~
 list.c:105:5: note: each undeclared identifier is reported only once for each function it appears in
 a518389
+Thu Mar 26 07:35:49 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:94:31: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+   94 |     if(list->current == NULL) return;
+      |                               ^~~~~~
+list.c:93:8: note: declared here
+   93 | void * popCurrent(List * list) {
+      |        ^~~~~~~~~~
+list.c:103:41: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+  103 |         if(list->current->prev == NULL) return;
+      |                                         ^~~~~~
+list.c:93:8: note: declared here
+   93 | void * popCurrent(List * list) {
+      |        ^~~~~~~~~~
+list.c:105:5: error: unknown type name ‘none’
+  105 |     none* dato = (void*)list->current->data;
+      |     ^~~~
+30969fa
