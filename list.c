@@ -103,7 +103,7 @@ void * popCurrent(List * list) {
         if(list->current->prev == NULL) return;
     }
     dato = list->current->data;  
-    free(list->current)
+    free(list->current);
     return dato;
 }
 
