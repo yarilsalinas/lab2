@@ -33,3 +33,32 @@ Thu Mar 26 07:22:40 PM UTC 2026:
  1 file changed, 4 insertions(+), 4 deletions(-)
  tests:  0|0
 dd706b7
+Thu Mar 26 07:34:06 PM UTC 2026: 
+ list.c | 13 ++++++++++---
+ 1 file changed, 10 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:94:31: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+   94 |     if(list->current == NULL) return;
+      |                               ^~~~~~
+list.c:93:8: note: declared here
+   93 | void * popCurrent(List * list) {
+      |        ^~~~~~~~~~
+list.c:103:41: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+  103 |         if(list->current->prev == NULL) return;
+      |                                         ^~~~~~
+list.c:93:8: note: declared here
+   93 | void * popCurrent(List * list) {
+      |        ^~~~~~~~~~
+list.c:105:5: error: ‘dato’ undeclared (first use in this function)
+  105 |     dato = list->current->data;
+      |     ^~~~
+list.c:105:5: note: each undeclared identifier is reported only once for each function it appears in
+list.c:106:24: error: expected ‘;’ before ‘return’
+  106 |     free(list->current)
+      |                        ^
+      |                        ;
+  107 |     return dato;
+      |     ~~~~~~              
+3bc0820

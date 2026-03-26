@@ -91,13 +91,20 @@ void * popBack(List * list) {
 // Nota: El current debe quedar apuntando al nodo siguiente del eliminado.
 
 void * popCurrent(List * list) {
-    Node* izq = list->current->prev;
-    Node* der = list->current->next;
-
-    izq->next = der;
-    der->prev = izq;
-         
-    return list->current->data ;
+    if(list->current == NULL) return;
+    
+    if(list->current->next != NULL){
+        Node* izq = list->current->prev;
+        Node* der = list->current->next;
+        izq->next = der;
+        der->prev = izq;
+    }
+    else{
+        if(list->current->prev == NULL) return;
+    }
+    dato = list->current->data;  
+    free(list->current)
+    return dato;
 }
 
 void cleanList(List * list) {
