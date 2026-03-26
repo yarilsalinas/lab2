@@ -95,19 +95,19 @@ void * popCurrent(List * list)
     if(list->head == NULL) return NULL;
     Node *derecha = list->current->next;
     Node *izquierda = list->current->prev;
-    void *ptrValor = (void*)list->current->data;
+    void *ptrD = (void*)list->current->data;
     
     if(izquierda == NULL) {
         list->current = NULL;
         list->head = derecha;
         list->head->prev = NULL;
-        return ptrValor;
+        return ptrD;
     }
     if(derecha == NULL){
         list->current = NULL;
         list->tail = izquierda;
         list->tail->next = NULL;
-        return ptrValor;
+        return ptrD;
     }
     else{
         list->current = NULL;
@@ -116,7 +116,7 @@ void * popCurrent(List * list)
     }
     
     free(list->current);
-    return ptrValor;
+    return ptrD;
 }
 
 void cleanList(List * list) {
