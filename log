@@ -1,0 +1,30 @@
+Thu Mar 26 07:22:08 PM UTC 2026: 
+ list.c | 8 +++++++-
+ 1 file changed, 7 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:94:6: error: expected expression before ‘Node’
+   94 |     *Node izq = list->current->prev;
+      |      ^~~~
+list.c:95:6: error: expected expression before ‘Node’
+   95 |     *Node der = list->current->next;
+      |      ^~~~
+list.c:97:5: error: ‘izq’ undeclared (first use in this function)
+   97 |     izq->next = der
+      |     ^~~
+list.c:97:5: note: each undeclared identifier is reported only once for each function it appears in
+list.c:97:17: error: ‘der’ undeclared (first use in this function)
+   97 |     izq->next = der
+      |                 ^~~
+list.c:97:20: error: expected ‘;’ before ‘der’
+   97 |     izq->next = der
+      |                    ^
+      |                    ;
+   98 |     der->prev = izq
+      |     ~~~             
+list.c:101:1: error: control reaches end of non-void function [-Werror=return-type]
+  101 | }
+      | ^
+cc1: all warnings being treated as errors
+2aeda66
