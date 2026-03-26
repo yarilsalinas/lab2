@@ -117,3 +117,8 @@ list.c:105:5: error: unknown type name ‘none’
   105 |     none* dato = (void*)list->current->data;
       |     ^~~~
 c631455
+Thu Mar 26 07:37:20 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  0|0
+9ff256a
