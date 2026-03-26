@@ -90,29 +90,33 @@ void * popBack(List * list) {
 // 6. Programe la función void* popCurrent(List * list), la cual elimina el nodo que está en la posición del current de la lista enlazada, y además retorna el dato del nodo eliminado.
 // Nota: El current debe quedar apuntando al nodo siguiente del eliminado.
 
-void * popCurrent(List * list) {
-    if(list->current == NULL || list->head == NULL) return NULL;
+void * popCurrent(List * list)
+{
+    if(list->head == NULL) return NULL;
+    Node *derecha = list->current->next;
+    Node *izquierda = list->current->prev;
+    void *ptrValor = (void*)list->current->data;
     
-    elsif(list->current->next != NULL && list->current->prev != NULL){
-        Node* izq = list->current->prev;
-        Node* der = list->current->next;
-        izq->next = der;
-        der->prev = izq;
-        }
-        
-    else{
-        if(list->current->next == NULL){
-            Node* izq = list->current->prev;
-            izq->next = NULL;
-        }
-        if(list->current == list->head){
-            Node* der = list->current->next;
-            list->head = der;
-        }
+    if(izquierda == NULL) {
+        list->current = NULL;
+        list->head = derecha;
+        list->head->prev = NULL;
+        return ptrValor;
     }
-    void* dato = (void*)list->current->data;  
+    if(derecha == NULL){
+        list->current = NULL;
+        list->tail = izquierda;
+        list->tail->next = NULL;
+        return ptrValor;
+    }
+    else{
+        list->current = NULL;
+        izquierda->next = derecha;
+        derecha->prev = izquierda;
+    }
+    
     free(list->current);
-    return dato;
+    return ptrValor;
 }
 
 void cleanList(List * list) {
