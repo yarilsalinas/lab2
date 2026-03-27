@@ -426,3 +426,16 @@ Fri Mar 27 11:33:34 PM UTC 2026:
  tests:  10|2
 total_score: 40/60
 25ce1b1
+Fri Mar 27 11:57:58 PM UTC 2026: 
+ list.c | 14 ++++++++++++++
+ 1 file changed, 14 insertions(+)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘pushCurrent’:
+list.c:112:40: error: expected ‘;’ before ‘}’ token
+  112 |         list->current->next = nuevoNodo
+      |                                        ^
+      |                                        ;
+  113 |     }
+      |     ~                                   
+811bb8e

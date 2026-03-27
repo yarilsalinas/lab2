@@ -97,6 +97,20 @@ void pushBack(List * list, void * data) {
 // 5. Programe la función void pushCurrent(List * list, void* data), la cual agrega un dato a continuación del nodo apuntado por list->current.
 
 void pushCurrent(List * list, void * data) {
+    Node* nuevoNodo = createNode(data);
+    if(list->head == NULL){
+       list->head = nuevoNodo; 
+    }
+    if(list->current->next == NULL){
+        list->current->next = nuevoNodo;
+        list->tail = nuevoNodo;
+    }
+    else{
+        nuevoNodo->next = list->current->next;
+        nuevoNodo->prev = list->current;
+        list->current->next->prev = nuevoNodo;
+        list->current->next = nuevoNodo
+    }
     
 }
 
