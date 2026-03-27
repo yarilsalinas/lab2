@@ -243,3 +243,25 @@ list.c:53:1: error: control reaches end of non-void function [-Werror=return-typ
       | ^
 cc1: all warnings being treated as errors
 0c91050
+Fri Mar 27 10:28:54 PM UTC 2026: 
+ list.c | 10 +++++-----
+ 1 file changed, 5 insertions(+), 5 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘createList’:
+list.c:36:5: error: expected expression before ‘return’
+   36 |     return list;
+      |     ^~~~~~
+list.c:35:11: error: unused variable ‘list’ [-Werror=unused-variable]
+   35 |     List* list = (List*)
+      |           ^~~~
+list.c: In function ‘firstList’:
+list.c:45:5: error: expected ‘;’ before ‘list’
+   45 |     list->current = list->head;
+      |     ^~~~
+list.c: In function ‘createList’:
+list.c:37:1: error: control reaches end of non-void function [-Werror=return-type]
+   37 | }
+      | ^
+cc1: all warnings being treated as errors
+415dfe9
