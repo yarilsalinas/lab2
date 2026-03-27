@@ -302,3 +302,14 @@ list.c:72:1: error: control reaches end of non-void function [-Werror=return-typ
       | ^
 cc1: all warnings being treated as errors
 277e5bb
+Fri Mar 27 11:04:29 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘prevList’:
+list.c:70:19: error: statement with no effect [-Werror=unused-value]
+   70 |     list->current == list->current->prev;
+      |     ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+cc1: all warnings being treated as errors
+2e3f607
