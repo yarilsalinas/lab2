@@ -318,3 +318,25 @@ Fri Mar 27 11:10:59 PM UTC 2026:
  1 file changed, 1 insertion(+), 1 deletion(-)
  tests:  0|0
 a0f664a
+Fri Mar 27 11:12:45 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘prevList’:
+list.c:69:8: error: expected ‘(’ before ‘list’
+   69 |     if list->current == NULL || list->current->prev == NULL) return NULL;
+      |        ^~~~
+      |        (
+list.c:69:12: error: statement with no effect [-Werror=unused-value]
+   69 |     if list->current == NULL || list->current->prev == NULL) return NULL;
+      |        ~~~~^~~~~~~~~
+list.c:69:5: error: this ‘if’ clause does not guard... [-Werror=misleading-indentation]
+   69 |     if list->current == NULL || list->current->prev == NULL) return NULL;
+      |     ^~
+list.c:69:60: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   69 |     if list->current == NULL || list->current->prev == NULL) return NULL;
+      |                                                            ^
+list.c:69:60: error: expected statement before ‘)’ token
+cc1: all warnings being treated as errors
+63a1bd2
