@@ -400,3 +400,17 @@ Fri Mar 27 11:27:12 PM UTC 2026:
  tests:  9|3
 total_score: 30/60
 bd09a6e
+Fri Mar 27 11:31:35 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘pushFront’:
+list.c:79:5: error: this ‘if’ clause does not guard... [-Werror=misleading-indentation]
+   79 |     if(list->head == NULL) list->head = nuevoNodo; return;
+      |     ^~
+list.c:79:52: note: ...this statement, but the latter is misleadingly indented as if it were guarded by the ‘if’
+   79 |     if(list->head == NULL) list->head = nuevoNodo; return;
+      |                                                    ^~~~~~
+cc1: all warnings being treated as errors
+f83b26e

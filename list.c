@@ -75,8 +75,8 @@ void * prevList(List * list) {
 // Puede utilizar la función Node* createNode(void * data) la cual crea, incializa y retorna un nodo con el dato correspondiente.
 
 void pushFront(List * list, void * data) {
-    if(list->head == NULL) return;
     Node* nuevoNodo = createNode(data);
+    if(list->head == NULL) list->head = nuevoNodo; return;
     Node* primero = list->head;
     nuevoNodo->next = primero;
     primero->prev = nuevoNodo;
