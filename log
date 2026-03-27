@@ -177,3 +177,36 @@ Thu Mar 26 08:00:16 PM UTC 2026:
  tests:  1|5
 total_score: 10/60
 9974258
+Fri Mar 27 10:22:52 PM UTC 2026: 
+ list.c | 11 ++++++++---
+ 1 file changed, 8 insertions(+), 3 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘createList’:
+list.c:36:5: error: expected expression before ‘return’
+   36 |     return list;
+      |     ^~~~~~
+list.c:35:11: error: unused variable ‘list’ [-Werror=unused-variable]
+   35 |     List* list = (List*)
+      |           ^~~~
+list.c: In function ‘nextList’:
+list.c:50:40: error: expected ‘;’ before ‘void’
+   50 |     list->current = list->current->next
+      |                                        ^
+      |                                        ;
+   51 |     void *ptrC = (void*)list->current;
+      |     ~~~~                                
+list.c:52:12: error: ‘ptrC’ undeclared (first use in this function)
+   52 |     return ptrC;
+      |            ^~~~
+list.c:52:12: note: each undeclared identifier is reported only once for each function it appears in
+list.c: In function ‘createList’:
+list.c:37:1: error: control reaches end of non-void function [-Werror=return-type]
+   37 | }
+      | ^
+list.c: In function ‘nextList’:
+list.c:53:1: error: control reaches end of non-void function [-Werror=return-type]
+   53 | }
+      | ^
+cc1: all warnings being treated as errors
+845c86f
