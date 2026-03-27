@@ -394,3 +394,9 @@ list.c:77:6: note: declared here
    77 | void pushFront(List * list, void * data) {
       |      ^~~~~~~~~
 d82f1dd
+Fri Mar 27 11:27:12 PM UTC 2026: 
+ list.c | 1 -
+ 1 file changed, 1 deletion(-)
+ tests:  9|3
+total_score: 30/60
+bd09a6e
