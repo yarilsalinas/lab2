@@ -282,3 +282,23 @@ Fri Mar 27 11:01:21 PM UTC 2026:
  tests:  6|4
 total_score: 20/60
 6d92439
+Fri Mar 27 11:04:07 PM UTC 2026: 
+ list.c | 4 +++-
+ 1 file changed, 3 insertions(+), 1 deletion(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘prevList’:
+list.c:70:19: error: statement with no effect [-Werror=unused-value]
+   70 |     list->current == list->current->prev
+      |     ~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~
+list.c:70:41: error: expected ‘;’ before ‘return’
+   70 |     list->current == list->current->prev
+      |                                         ^
+      |                                         ;
+   71 |     return list->current->data;
+      |     ~~~~~~                               
+list.c:72:1: error: control reaches end of non-void function [-Werror=return-type]
+   72 | }
+      | ^
+cc1: all warnings being treated as errors
+277e5bb
