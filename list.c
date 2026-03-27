@@ -42,13 +42,13 @@ List * createList() {
 
 void * firstList(List * list) {
     list->current = list->head;
-    void *ptrC = (void*)list->current;
+    void *ptrC = (void*)list->current->data;
     return ptrC;
 }
 
 void * nextList(List * list) {
     list->current = list->current->next    
-    void *ptrC = (void*)list->current;
+    void *ptrC = (void*)list->current->data;
     return ptrC;
 }
 
