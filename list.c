@@ -33,7 +33,10 @@ Node * createNode(void * data) {
 
 List * createList() {
     List * L = (List *)malloc(sizeof(List));
-    return NULL;
+    L->head = NULL;
+    L->current = NULL;
+    L->tail = NULL;
+    return L;
 }
 
 // 2. Programe las funciones void * firstList(List * list) y void * nextList(List * list).
