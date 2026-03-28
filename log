@@ -462,3 +462,12 @@ list.c:35:12: error: unused variable ‘L’ [-Werror=unused-variable]
       |            ^
 cc1: all warnings being treated as errors
 beccd8b
+Sat Mar 28 12:13:07 AM UTC 2026: 
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘createList’:
+list.c:35:12: error: unused variable ‘L’ [-Werror=unused-variable]
+   35 |     List * L = (List *)malloc(sizeof(List));
+      |            ^
+cc1: all warnings being treated as errors
+2cde444
